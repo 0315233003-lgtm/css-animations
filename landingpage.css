@@ -11,12 +11,15 @@ body {
     background-repeat: no-repeat;
     background-size: cover;
     height: 100vh;
+    display: flex;
+    flex-direction: ;
     /* Add flex properties to align left and center vertically */
 }
 
 h1 {
     font-size: 140px;
     color: white;
+    transform:translateX(-100px)
 }
 
 #heading1 {
@@ -36,6 +39,9 @@ h1 {
 
 .nav {
     height: 60vh;
+    position: absolute;
+    right: 0px;
+    top:20%;
     /* Position on the right */
 
     /* Use flex properties to space out links */
@@ -53,5 +59,11 @@ h1 {
 }
 
 .nav a:hover {
+
     /* Add nav link hover effect */
+}
+
+@keyframes slide-right {
+    0% {
+        transform: translateX()
 }

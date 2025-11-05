@@ -42,4 +42,7 @@ img {
     33% {
         transform: rotate(15deg) translateX(0px);
     }
+    66% {
+        transform: roatate(-15deg) translateX()
+    }
 }
